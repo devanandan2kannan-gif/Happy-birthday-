@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Chacky ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio
+    id="backgroundMusic"
+    src="music.mp3"
+    preload="auto">
+</audio>
+
+
+<!-- =====================================
+     OPENING
+===================================== -->
+
+<section class="screen opening" id="opening">
+
+    <div class="stars"></div>
+
+    <div class="opening-content">
+
+        <p class="opening-line">
+            There are some people you meet...
+        </p>
+
+        <p class="opening-line second">
+            ...and some people who become a part of you.
+        </p>
+
+        <h1>
+            Chackychaa
+        </h1>
+
+        <p class="little-text">
+            this little story is for you
+        </p>
+
+        <button id="beginButton" type="button">
+            BEGIN
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     BIRTHDAY
+===================================== -->
+
+<section class="screen birthday" id="birthdayScene">
+
+    <div class="birthday-content">
+
+        <p class="small-heading">
+            Today isn't just another day
+        </p>
+
+        <div class="eighteen">
+            18
+        </div>
+
+        <div class="line"></div>
+
+        <p class="happy">
+            HAPPY BIRTHDAY
+        </p>
+
+        <h2>
+            Chackychaa
+        </h2>
+
+        <p class="birthday-message">
+            Eighteen years of becoming
+            the person you were meant to be.
+
+            <br><br>
+
+            And somehow, I'm lucky enough
+            to have memories with you.
+
+            <br><br>
+
+            I wish you the best birthday ever. ❤️
+        </p>
+
+        <button
+            type="button"
+            id="birthdayNext">
+            CONTINUE
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     MEMORY INTRO
+===================================== -->
+
+<section class="screen memory" id="memoryScene">
+
+    <div class="memory-content">
+
+        <p class="memory-small">
+            Before we go any further...
+        </p>
+
+        <h2>
+            I want you to remember
+        </h2>
+
+        <p class="memory-text">
+            the little moments,
+            <br>
+            the stupid ones,
+            <br>
+            the beautiful ones,
+            <br>
+            and everything in between.
+        </p>
+
+        <button
+            type="button"
+            id="memoryStart">
+            OUR STORY
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     PHOTO JOURNEY
+===================================== -->
+
+<section class="screen photos" id="photoJourney">
+
+    <div class="memory-slide active">
+
+        <div class="photo-number">
+            01 / 08
+        </div>
+
+        <div class="photo-frame ratio-1">
+            <img src="photo1.jpg" alt="Memory 1">
+        </div>
+
+        <p class="caption">
+            And somehow, it all began...
+        </p>
+
+    </div>
+
+
+    <div class="memory-slide">
+
+        <div class="photo-number">
+            02 / 08
+        </div>
+
+        <div class="photo-frame ratio-2">
+            <img src="photo2.jpeg" alt="Memory 2">
+        </div>
+
+        <p class="caption">
+            Then came all the little moments.
+        </p>
+
+    </div>
+
+
+    <div class="memory-slide">
+
+        <div class="photo-number">
+            03 / 08
+        </div>
+
+        <div class="photo-frame ratio-3">
+            <img src="photo3.jpg" alt="Memory 3">
+        </div>
+
+        <p class="caption">
+            The kind of memories I never want to forget.
+        </p>
+
+    </div>
+
+
+    <div class="memory-slide">
+
+        <div class="photo-number">
+            04 / 08
+        </div>
+
+        <div class="photo-frame ratio-4">
+            <img src="photo4.jpg" alt="Memory 4">
+        </div>
+
+        <p class="caption">
+            Just you. Just me. Just us.
+        </p>
+
+    </div>
+
+
+    <div class="memory-slide">
+
+        <div class="photo-number">
+            05 / 08
+        </div>
+
+        <div class="photo-frame ratio-5">
+            <img src="photo5.jpg" alt="Memory 5">
+        </div>
+
+        <p class="caption">
+            Some moments stay with you.
+        </p>
+
+    </div>
+
+
+    <div class="memory-slide">
+
+        <div class="photo-number">
+            06 / 08
+        </div>
+
+        <div class="photo-frame ratio-6">
+            <img src="photo6.jpg" alt="Memory 6">
+        </div>
+
+        <p class="caption">
+            I wish I could live these days again.
+        </p>
+
+    </div>
+
+
+    <div class="memory-slide">
+
+        <div class="photo-number">
+            07 / 08
+        </div>
+
+        <div class="photo-frame ratio-7">
+            <img src="photo7.jpg" alt="Memory 7">
+        </div>
+
+        <p class="caption">
+            If I could go back,
+            I'd choose these moments again.
+        </p>
+
+    </div>
+
+
+    <div class="memory-slide">
+
+        <div class="photo-number">
+            08 / 08
+        </div>
+
+        <div class="photo-frame ratio-8">
+            <img src="photo8.jpg" alt="Memory 8">
+        </div>
+
+        <p class="caption">
+            And maybe...
+            this isn't the end of our story.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     LETTER
+===================================== -->
+
+<section class="screen letter" id="letterScene">
+
+    <div class="letter-content">
+
+        <p class="letter-small">
+            One last thing...
+        </p>
+
+        <h2>
+            Chackychaa ❤️
+        </h2>
+
+        <div class="letter-line"></div>
+
+        <p class="letter-text">
+
+            I really wish we could get back together.
+
+            I still think about you 24/7,
+            and honestly, I don't know what
+            else to say except that I really miss you.
+
+            <br><br>
+
+            Even if you reject this, it's okay.
+
+            Thank you for opening this
+            and coming this far.
+
+            <br><br>
+
+            You have so much potential in your life,
+            and I genuinely believe you can do
+            anything you put your mind to.
+
+            <br><br>
+
+            Take care of yourself and your health.
+
+            And if something ever feels hard,
+            or if you ever feel like you want to
+            share something and there's no one around,
+            I'm just one call away.
+
+            <br><br>
+
+            Take care of yourself. ❤️
+
+        </p>
+
+        <p class="letter-sign">
+            — Kunju ❤️
+        </p>
+
+        <button
+            id="letterContinue"
+            type="button"
+            class="letter-continue">
+            CONTINUE ❤️
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     REPLY
+===================================== -->
+
+<section class="screen reply" id="replyScene">
+
+    <div class="reply-content">
+
+        <p class="reply-small">
+            I've said everything I wanted to say...
+        </p>
+
+        <h2>
+            Now it's your turn.
+        </h2>
+
+        <p class="reply-message">
+
+            Chackychaa, if there's anything
+            you want to tell me,
+            you can write it here.
+
+            <br><br>
+
+            No pressure.
+            Just be honest. ❤️
+
+        </p>
+
+        <textarea
+            id="replyMessage"
+            placeholder="Write anything you want me to know..."></textarea>
+
+        <button
+            id="sendReply"
+            type="button">
+            SEND ❤️
+        </button>
+
+        <p id="replyStatus" class="reply-status"></p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     QUESTION
+===================================== -->
+
+<section class="screen question" id="questionScene">
+
+    <div class="question-content">
+
+        <p class="question-small">
+            There's just one thing left to ask...
+        </p>
+
+        <h2>
+            Would you give us<br>
+            one more chance? ❤️
+        </h2>
+
+        <div class="question-line"></div>
+
+        <p class="question-text">
+
+            Whatever your answer is,
+            please be honest.
+
+            <br>
+
+            I'll respect it.
+
+        </p>
+
+        <div class="question-buttons">
+
+            <button id="yesChance" type="button">
+                YES ❤️
+            </button>
+
+            <button id="noChance" type="button">
+                NO
+            </button>
+
+        </div>
+
+        <p id="questionStatus" class="question-status"></p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     NO — ONE LAST LITTLE LETTER
+===================================== -->
+
+<section class="screen no-letter" id="noLetterScene">
+
+    <div class="no-letter-content">
+
+        <p class="no-letter-small">
+            Before you go...
+        </p>
+
+        <h2>
+            One little thing. ❤️
+        </h2>
+
+        <div class="no-letter-line"></div>
+
+        <p class="no-letter-text">
+
+            I understand your answer,
+            and I respect it.
+
+            <br><br>
+
+            But if someday,
+            somewhere down the road,
+            you ever change your mind...
+
+            <br><br>
+
+            If you ever feel like
+            there's still something left
+            between us...
+
+            <br><br>
+
+            You know where to find me.
+
+            <br><br>
+
+            I won't ask you to wait.
+            I won't ask you to promise anything.
+
+            <br><br>
+
+            Just know that
+            I'll always leave a little space
+            for you in my heart.
+
+        </p>
+
+        <p class="no-letter-sign">
+            — Kunju ❤️
+        </p>
+
+        <button
+            id="noLetterContinue"
+            type="button">
+            CONTINUE
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================
+     FINAL
+===================================== -->
+
+<section class="screen final" id="finalScene">
+
+    <div class="final-content">
+
+        <p class="final-small">
+            No matter what your answer was...
+        </p>
+
+        <h2>
+            I ALWAYS<br>
+            LOVE YOU MORE.
+        </h2>
+
+        <div class="final-line"></div>
+
+        <p class="final-text">
+
+            Some feelings don't disappear
+            just because a story changes.
+
+            <br><br>
+
+            Whatever happens,
+            whatever life brings us,
+
+            <br><br>
+
+            a part of me will always
+            be grateful that I got to love you.
+
+        </p>
+
+        <p class="final-sign">
+            — Kunju ❤️
+        </p>
+
+        <button
+            id="finishButton"
+            type="button">
+            FINISH ❤️
+        </button>
+
+    </div>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
